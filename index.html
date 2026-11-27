@@ -352,9 +352,20 @@
     /* Video Consent Text */
     .video-consent-text { color: var(--muted); font-size: 0.8rem; margin-top: 0.5rem; text-align: center; font-style: italic; }
 
+  
+    /* Skip link — hidden until focused */
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background: var(--accent); color: var(--bg);
+      padding: 0.75rem 1rem; font-size: 0.9rem; font-weight: 600;
+      text-decoration: none; border-radius: 4px; z-index: 300;
+    }
+    .skip-link:focus-visible { left: 1rem; }
   </style>
 </head>
 <body id="top">
+
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <!-- Navigation -->
   <nav>
@@ -387,7 +398,7 @@
     </div>
   </section>
 
-  <main>
+  <main id="main">
   <!-- Games Development -->
   <section class="alt-bg" id="gamedev">
     <div class="container">
